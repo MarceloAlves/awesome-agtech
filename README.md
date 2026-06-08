@@ -12,6 +12,10 @@ A curated list of technology companies, resources, and tools in the agricultural
 * [Data.gov](https://catalog.data.gov/dataset?groups=agriculture8571#topic=food_navigation) - Agricultural open data from the US Government.
 * [Open Ag Data Alliance](https://github.com/oada) - The Open Ag Data Alliance is an open project designed to bring interoperability, security, and privacy to agricultural data.
 
+## AI Agent Tools
+
+* [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring for autonomous agriculture AI agents. Verify agent wallet identity before x402 micropayment access to satellite imagery, soil sensor feeds, weather data APIs, and field robotics data streams. Zero-install MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
+
 ## Software
 
 #### Open Source
