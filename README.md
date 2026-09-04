@@ -26,6 +26,7 @@ A curated list of technology companies, resources, and tools in the agricultural
 * [AgSquared](http://www.agsquared.com/) - AgSquared is a records keeping web application for planning, management and record keeping on farms.
 * [CattleMax](https://www.cattlemax.com/) - CattleMax makes beef herd management software.
 * [Farm Business Network](https://www.farmersbusinessnetwork.com/) - FBN provides agronomic data, market data, and pricing transparency for crop farmers.
+* [Headway Ag](https://headwayfence.com/) - Headway Ag builds self-powered virtual fencing ear tags that replace barbed wire with herd health and land intelligence.
 * [LocalOrbit](https://localorbit.com/) - Local Orbit is a web app that provides sales and business management tools for local food producers, aggregators and distributors.
 * [Sirrus](https://www.sstsoftware.com/Sirrus.html) - Sirrus is an iOS app that helps agronomists and farmers collaborate on farming decisions by making field data accessible and easy to collect. 
 * [Summit](https://www.sstsoftware.com/SSTSummit.html) -  Summit is precision ag software built on the agX platform for processing of raw farm data into valuable information reports.
