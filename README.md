@@ -24,6 +24,7 @@ A curated list of technology companies, resources, and tools in the agricultural
 #### Proprietary
 * [Agrible](https://www.agrible.com/) - Agrible provides realtime data sharing between growers, retailers and processors.
 * [AgSquared](http://www.agsquared.com/) - AgSquared is a records keeping web application for planning, management and record keeping on farms.
+* [Agro GPS](https://agrogps.eu/en/) - Agro GPS is a field notebook and spray record app for farms in 34 European countries that checks each plant protection product against the official national register and works offline.
 * [CattleMax](https://www.cattlemax.com/) - CattleMax makes beef herd management software.
 * [Farm Business Network](https://www.farmersbusinessnetwork.com/) - FBN provides agronomic data, market data, and pricing transparency for crop farmers.
 * [LocalOrbit](https://localorbit.com/) - Local Orbit is a web app that provides sales and business management tools for local food producers, aggregators and distributors.
