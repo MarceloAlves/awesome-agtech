@@ -19,6 +19,7 @@ A curated list of technology companies, resources, and tools in the agricultural
 * [FarmData](https://farmdata.dickinson.edu/guest.php) - FarmData is a free open farm management tool to help operate a farm.
 * [farmOS](https://github.com/farmOS/farmOS) - farmOS is a web-based application for farm management, planning, and record keeping.
 * [ISOBlue](https://www.isoblue.org/) - ISOBlue is a open source solution for connected farm machinery.
+- [MistCulture CEA Formulas](https://github.com/MistCulture/cea-formulas) - MIT-licensed reference implementations of hydroponic stoichiometry, Magnus-Tetens leaf-offset VPD, and PAR/DLI equations, paired with 31 free browser-private calculators at [mistculture.com/tools](https://mistculture.com/tools/).
 * [Tania](https://github.com/Tanibox/tania-core) - Tania is a free and open source farming management system for everyone. You can manage your areas, reservoirs, farm tasks, inventories, and the crop growing progress.
 
 #### Proprietary
